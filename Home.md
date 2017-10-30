@@ -9,5 +9,5 @@
     + 422453	Pálenik, Jakub Jozef
     + 461468	Ivan, Róbert
 
-3. **Class diagram:**
-![Class diagram](PA165-Pneuservis/diagrams/class.svg?sanitize=true)
+3. **UML diagrams:**
+UML diagrams can be found at the [Diagrams](Diagrams) wiki page.

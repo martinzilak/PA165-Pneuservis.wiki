@@ -4,4 +4,4 @@
 
 2. ## Class diagram
 
-[![class diagram](PA165-Pneuservis/diagrams/class.svg?sanitize=true)](PA165-Pneuservis/diagrams/class.svg)
+[![class diagram](https://raw.githubusercontent.com/tinnyx/PA165-Pneuservis/master/diagrams/diagram.jpg)](https://raw.githubusercontent.com/tinnyx/PA165-Pneuservis/master/diagrams/diagram.jpg)
